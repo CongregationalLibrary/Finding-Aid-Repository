@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="https://raw.githubusercontent.com/SAA-SDT/EAD3/master/ead3.rng"
+      type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<ead xmlns="http://ead3.archivists.org/schema/">
+  <control countryencoding="iso3166-1" dateencoding="iso8601" langencoding="iso639-2b"
+    relatedencoding="marc" repositoryencoding="iso15511" scriptencoding="iso15924">
+    <recordid
+      instanceurl="https://raw.githubusercontent.com/CongregationalLibrary/Finding-Aid-Repository/master/EAD/BostonMAShawmut-5097.xml"
+      >BostonMAShawmut-5097</recordid>
+    <representation localtype="pdf"
+      href="https://congregationallibrary.org/wp-content/uploads/2026/12/BostonMAShawmut-5097.pdf"/>
+    <filedesc>
+      <titlestmt>
+        <titleproper>Boston, Mass. Shawmut Congregational Church records, 1851,
+          1902-1918.</titleproper>
+        <author>Eleanor Phillips</author>
+      </titlestmt>
+      <publicationstmt>
+        <publisher>Congregational Library &amp; Archives</publisher>
+        <address>
+          <addressline>14 Beacon Street</addressline>
+          <addressline>Suite 200</addressline>
+          <addressline>Boston, MA 02108</addressline>
+          <addressline localtype="business">617-523-0470</addressline>
+          <addressline localtype="email">info@14beacon.org</addressline>
+          <addressline>
+            <ref href="http://www.CongregationalLibrary.org"
+              linktitle="http://www.CongregationalLibrary.org" show="new"
+              >http://www.CongregationalLibrary.org</ref>
+          </addressline>
+        </address>
+        <date>2026-12-07</date>
+        <num>RG5097</num>
+      </publicationstmt>
+    </filedesc>
+    <maintenancestatus value="derived"/>
+    <maintenanceagency countrycode="US">
+      <agencycode>US-MBC</agencycode>
+      <agencyname>Congregational Library &amp; Archives</agencyname>
+    </maintenanceagency>
+    <languagedeclaration>
+      <language langcode="eng">English</language>
+      <script scriptcode="Latn">Latin</script>
+    </languagedeclaration>
+    <conventiondeclaration>
+      <abbr>DACS 2019.0.3</abbr>
+      <citation>Describing Archives: A Content Standard</citation>
+    </conventiondeclaration>
+    <localcontrol localtype="findaidstatus">
+      <term>completed</term>
+    </localcontrol>
+    <maintenancehistory>
+      <maintenanceevent>
+        <eventtype value="derived"/>
+        <eventdatetime>2026-12-18T20:12:57+00:00</eventdatetime>
+        <agenttype value="machine"/>
+        <agent>ArchivesSpace v3.2.0</agent>
+        <eventdescription>This finding aid was produced using ArchivesSpace on Friday December 18,
+          2026 at 20:12</eventdescription>
+      </maintenanceevent>
+    </maintenancehistory>
+  </control>
+  <archdesc level="collection">
+    <did>
+      <unittitle>Boston, Mass. Shawmut Congregational Church records, 1851, 1902-1918.</unittitle>
+      <unitid>RG5097</unitid>
+      <repository>
+        <corpname>
+          <part>Congregational Library &amp; Archives</part>
+        </corpname>
+      </repository>
+      <langmaterial>
+        <languageset>
+          <language langcode="eng">English</language>
+          <script scriptcode="Latn">Latin</script>
+        </languageset>
+      </langmaterial>
+      <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+        <quantity>0.22</quantity>
+        <unittype>Cubic Feet</unittype>
+      </physdescstructured>
+      <physdesc localtype="container_summary">(1 box, 1 flat file folder)</physdesc>
+      <unitdatestructured calendar="gregorian" datechar="creation" unitdatetype="inclusive">
+        <daterange>
+          <fromdate standarddate="1851">1851</fromdate>
+          <todate standarddate="1918">1918</todate>
+        </daterange>
+      </unitdatestructured>
+      <unitdate calendar="gregorian" datechar="creation" unitdatetype="inclusive">1851,
+        1902-1918</unitdate>
+      <abstract>The Suffolk Union Congregational Church was established in 1845 in Boston,
+        Massachusetts. The church changed its name to Shawmut Congregational Church in 1897. The
+        church performed a survey of the church and neighborhood conditions and activities in 1917.
+        The church later merged with Park Street Church in 1954. The collection includes survey
+        supporting documents and manuscript drafts. Documents relating to the Shawmut auxiliary Red
+        Cross are also included.</abstract>
+      <origination label="Creator">
+        <corpname rules="rda" source="local">
+          <part>Shawmut Congregational Church (Boston, Mass.)</part>
+        </corpname>
+      </origination>
+      <origination label="Creator">
+        <persname rules="rda" source="local">
+          <part>James, D. M. (James, D. Melancthon)</part>
+        </persname>
+      </origination>
+      <origination label="Creator">
+        <corpname identifier="n97065603" source="lcnaf">
+          <part>Suffolk Union Congregational Church (Boston, Mass.)</part>
+        </corpname>
+      </origination>
+    </did>
+    <accessrestrict>
+      <head> Restrictions on Access</head>
+      <p>Access to this collection is unrestricted and open to the public.</p>
+    </accessrestrict>
+    <userestrict>
+      <head>Restrictions on Use</head>
+      <p>Items in this collection are subject to U.S. Copyright Law. It is the responsibility of the
+        researcher to determine the copyright status of collection items and to secure any
+        permissions necessary for their reproduction and publication. Requests for permission to
+        publish material must be discussed with the archivist or librarian.</p>
+    </userestrict>
+    <prefercite>
+      <head>Preferred Citation</head>
+      <p>[Identification of item], in the Boston, Mass. Shawmut Congregational Church records, 1851,
+        1902-1918, RG5097. The Congregational Library &amp; Archives, Boston, MA.</p>
+    </prefercite>
+    <acqinfo>
+      <head>Acquisition Information</head>
+      <p>The date of donation and donor information for this collection is unknown. The collection
+        was transferred from the Library to the Archives in 2010. Accession number 2010-10.</p>
+      <p>The Boston, Mass. Shawmut Church records, 1851 collection (RG0817) was merged into this
+        collection at an unknown time, likely 2014.</p>
+    </acqinfo>
+    <processinfo>
+      <head>Processing Information</head>
+      <p>Originally processed by Jessica Steytler, June 2014. Re-processed by Eleanor Phillips,
+        December 2026, according to the rules of Describing Archives: A Content Standard.</p>
+    </processinfo>
+    <bioghist>
+      <head>Historical Note</head>
+      <p>The Suffolk Union Congregational Church was founded in Boston, Massachusetts in 1845. In
+        1897, the church changed its name to Shawmut Congregational Church.</p>
+      <p>In 1917, Shawmut Congregational Church compiled a survey of the church and surrounding
+        neighborhood. The church was located in the South End of Boston, on the corner of Tremont
+        Street and West Brookline Street. D. M. James was the minister of Shawmut Congregational
+        Church during the time of the survey research and documentation, from 1915 to 1918. He
+        resigned as minister in 1918.</p>
+      <p>In 1917, Shawmut Congregational formed an American Red Cross auxiliary group. The group was
+        a part of the Boston Metropolitan Chapter of the American Red Cross. Shawmut Congregational
+        Church later merged with Park Street Church in 1954.</p>
+    </bioghist>
+    <scopecontent>
+      <head>Scope and Contents</head>
+      <p>The Shawmut Congregational Church, located in Boston, Massachusetts, records collection
+        consists of church membership records from 1851. A 1902 appreciation speech for Reverand
+        William T. McElveen is present. Documents supporting a survey done by the church range from
+        1915 to 1918. The survey was conducted to discover and portray the actual conditions of life
+        surrounding the church. The survey covered topics such as civics, housing, health, child
+        welfare, labor, education, recreation, delinquency, and church life. There is correspondence
+        from Reverand D. M. James dated between 1916 to 1918. Records from the Shawmut auxiliary Red
+        Cross are included. Two undated maps of Boston wards are present.</p>
+    </scopecontent>
+    <arrangement>
+      <head>Arrangement</head>
+      <p>Materials in this collection have been arranged in chronological order by start date.</p>
+    </arrangement>
+    <relatedmaterial>
+      <head>Related Materials</head>
+      <p>Additional records related to the Shawmut Congregational and Park Street Churches can be
+        found in the <ref
+          href="https://congregationallibrary.org/wp-content/uploads/2023/08/BostonMAParkSt-1284.pdf"
+          linktitle="Boston, Mass. Park Street Church records, 1804-1976, 2009, RG1284">Boston,
+          Mass. Park Street Church records, 1804-1976, 2009, RG1284</ref>.</p>
+    </relatedmaterial>
+    <controlaccess>
+      <subject identifier="sh85025591" source="lcsh">
+        <part>Church correspondence.</part>
+      </subject>
+      <subject identifier="sh85025606" source="lcsh">
+        <part>Church finance.</part>
+      </subject>
+      <subject identifier="sh85025649" source="lcsh">
+        <part>Church membership.</part>
+      </subject>
+      <subject identifier="sh85025741" source="lcsh">
+        <part>Church records and registers.</part>
+      </subject>
+      <subject identifier="sh85124079" source="lcsh">
+        <part>Social surveys.</part>
+      </subject>
+      <corpname identifier="n84161581" source="lcnaf">
+        <part>American Red Cross</part>
+      </corpname>
+      <corpname identifier="n91005318" source="lcnaf">
+        <part>American Red Cross. Boston Metropolitan Chapter</part>
+      </corpname>
+      <corpname identifier="n79045553" source="lcnaf">
+        <part>Boston (Mass.) -- Church history</part>
+      </corpname>
+      <corpname rules="rda" source="local">
+        <part>Shawmut Congregational Church (Boston, Mass.)</part>
+      </corpname>
+      <corpname identifier="n97065603" source="lcnaf">
+        <part>Suffolk Union Congregational Church (Boston, Mass.)</part>
+      </corpname>
+    </controlaccess>
+    <dsc>
+      <c level="file">
+        <did>
+          <unittitle>Church subscription list</unittitle>
+          <unitdatestructured calendar="gregorian" datechar="creation" unitdatetype="inclusive">
+            <datesingle standarddate="1851">1851</datesingle>
+          </unitdatestructured>
+          <container label="Mixed Materials" localtype="box">1</container>
+          <container localtype="folder">1</container>
+        </did>
+      </c>
+      <c level="file">
+        <did>
+          <unittitle>Rev. William T. McElveen, an Appreciation</unittitle>
+          <unitdatestructured calendar="gregorian" datechar="creation" unitdatetype="inclusive">
+            <datesingle standarddate="1902">1902</datesingle>
+          </unitdatestructured>
+          <container label="Mixed Materials" localtype="box">1</container>
+          <container localtype="folder">2</container>
+        </did>
+      </c>
+      <c level="file">
+        <did>
+          <unittitle>Survey supporting documents</unittitle>
+          <unitdatestructured calendar="gregorian" datechar="creation" unitdatetype="inclusive">
+            <daterange>
+              <fromdate standarddate="1915">1915</fromdate>
+              <todate standarddate="1918">1918</todate>
+            </daterange>
+          </unitdatestructured>
+          <unitdate calendar="gregorian" datechar="creation" unitdatetype="inclusive"
+            >1915-1918</unitdate>
+          <container label="Mixed Materials" localtype="box">1</container>
+          <container localtype="folder">3</container>
+        </did>
+      </c>
+      <c level="file">
+        <did>
+          <unittitle>D. M. James correspondence</unittitle>
+          <unitdatestructured calendar="gregorian" datechar="creation" unitdatetype="inclusive">
+            <daterange>
+              <fromdate standarddate="1916">1916</fromdate>
+              <todate standarddate="1918">1918</todate>
+            </daterange>
+          </unitdatestructured>
+          <unitdate calendar="gregorian" datechar="creation" unitdatetype="inclusive"
+            >1916-1918</unitdate>
+          <container label="Mixed Materials" localtype="box">1</container>
+          <container localtype="folder">4</container>
+        </did>
+      </c>
+      <c level="file">
+        <did>
+          <unittitle>Survey drafts</unittitle>
+          <unitdatestructured calendar="gregorian" datechar="creation" unitdatetype="inclusive">
+            <datesingle standarddate="1917">1917</datesingle>
+          </unitdatestructured>
+          <container label="Mixed Materials" localtype="box">1</container>
+          <container localtype="folder">5</container>
+        </did>
+      </c>
+      <c level="file">
+        <did>
+          <unittitle>Shawmut auxiliary Red Cross records</unittitle>
+          <unitdatestructured calendar="gregorian" datechar="creation" unitdatetype="inclusive">
+            <daterange>
+              <fromdate standarddate="1917">1917</fromdate>
+              <todate standarddate="1918">1918</todate>
+            </daterange>
+          </unitdatestructured>
+          <unitdate calendar="gregorian" datechar="creation" unitdatetype="inclusive"
+            >1917-1918</unitdate>
+          <container label="Mixed Materials" localtype="box">1</container>
+          <container localtype="folder">6</container>
+        </did>
+      </c>
+      <c level="file">
+        <did>
+          <unittitle>Maps of Boston wards</unittitle>
+          <unitdate calendar="gregorian" datechar="creation" unitdatetype="inclusive"
+            >undated</unitdate>
+          <container label="Mixed Materials" localtype="folder">6</container>
+        </did>
+      </c>
+    </dsc>
+  </archdesc>
+</ead>
