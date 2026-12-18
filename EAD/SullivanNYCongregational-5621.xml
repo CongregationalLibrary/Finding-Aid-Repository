@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="https://raw.githubusercontent.com/SAA-SDT/EAD3/master/ead3.rng"
+      type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<ead xmlns="http://ead3.archivists.org/schema/">
+  <control countryencoding="iso3166-1" dateencoding="iso8601" langencoding="iso639-2b"
+    relatedencoding="marc" repositoryencoding="iso15511" scriptencoding="iso15924">
+    <recordid
+      instanceurl="https://raw.githubusercontent.com/CongregationalLibrary/Finding-Aid-Repository/master/EAD/SullivanNYCongregational-5621.xml"
+      >SullivanNYCongregational-5621</recordid>
+    <representation localtype="pdf"
+      href="https://congregationallibrary.org/wp-content/uploads/2026/12/SullivanNYCongregational-5621.pdf"/>
+    <filedesc>
+      <titlestmt>
+        <titleproper>Sullivan, N.Y. Congregational Church in Sullivan records,
+          1804-1818.</titleproper>
+        <author>Zachary Bodnar</author>
+      </titlestmt>
+      <publicationstmt>
+        <publisher>Congregational Library &amp; Archives</publisher>
+        <address>
+          <addressline>14 Beacon Street</addressline>
+          <addressline>Suite 200</addressline>
+          <addressline>Boston, MA 02108</addressline>
+          <addressline localtype="business">617-523-0470</addressline>
+          <addressline localtype="email">info@14beacon.org</addressline>
+          <addressline>
+            <ref href="http://www.CongregationalLibrary.org"
+              linktitle="http://www.CongregationalLibrary.org" show="new"
+              >http://www.CongregationalLibrary.org</ref>
+          </addressline>
+        </address>
+        <date>2026-12-02</date>
+        <num>RG5621</num>
+      </publicationstmt>
+    </filedesc>
+    <maintenancestatus value="derived"/>
+    <maintenanceagency countrycode="US">
+      <agencycode>US-MBC</agencycode>
+      <agencyname>Congregational Library &amp; Archives</agencyname>
+    </maintenanceagency>
+    <languagedeclaration>
+      <language langcode="eng">English</language>
+      <script scriptcode="Latn">Latin</script>
+    </languagedeclaration>
+    <conventiondeclaration>
+      <abbr>DACS 2019.0.3</abbr>
+      <citation>Describing Archives: A Content Standard</citation>
+    </conventiondeclaration>
+    <localcontrol localtype="findaidstatus">
+      <term>completed</term>
+    </localcontrol>
+    <maintenancehistory>
+      <maintenanceevent>
+        <eventtype value="derived"/>
+        <eventdatetime>2026-12-18T16:41:01+00:00</eventdatetime>
+        <agenttype value="machine"/>
+        <agent>ArchivesSpace v3.2.0</agent>
+        <eventdescription>This finding aid was produced using ArchivesSpace on Friday December 18,
+          2026 at 16:41</eventdescription>
+      </maintenanceevent>
+    </maintenancehistory>
+  </control>
+  <archdesc level="collection">
+    <did>
+      <unittitle>Sullivan, N.Y. Congregational Church in Sullivan records, 1804-1818.</unittitle>
+      <unitid>RG5621</unitid>
+      <repository>
+        <corpname>
+          <part>Congregational Library &amp; Archives</part>
+        </corpname>
+      </repository>
+      <langmaterial>
+        <languageset>
+          <language langcode="eng">English</language>
+          <script scriptcode="Latn">Latin</script>
+        </languageset>
+      </langmaterial>
+      <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+        <quantity>1</quantity>
+        <unittype>Folder</unittype>
+      </physdescstructured>
+      <unitdatestructured calendar="gregorian" datechar="creation" unitdatetype="inclusive">
+        <daterange>
+          <fromdate standarddate="1804">1804</fromdate>
+          <todate standarddate="1818">1818</todate>
+        </daterange>
+      </unitdatestructured>
+      <unitdate calendar="gregorian" datechar="creation" unitdatetype="inclusive"
+        >1804-1818</unitdate>
+      <abstract>The Congregational Church in Sullivan, New York, was formally gathered in 1804 or
+        1805. A Presbyterian church was also formed in 1807 in Sullivan; that church closed in 1818
+        with members either moving to a Presbyterian church in Lenox or joining the Congregational
+        Church in Sullivan after the closure. The closure date of the Congregational Church in
+        Sullivan is unknown. This collection contains a single volume of church records which
+        documents the church's founding, governance, and early membership.</abstract>
+      <origination label="Creator">
+        <corpname rules="rda" source="local">
+          <part>Congregational Church in Sullivan (Sullivan, N.Y.)</part>
+        </corpname>
+      </origination>
+    </did>
+    <accessrestrict>
+      <head>Restrictions on Access</head>
+      <p>Access to this collection is unrestricted and open to the public.</p>
+    </accessrestrict>
+    <userestrict>
+      <head>Restrictions on Use</head>
+      <p>Items in this collection are subject to U.S. Copyright Law. It is the responsibility of the
+        researcher to determine the copyright status of collection items and to secure any
+        permissions necessary for their reproduction and publication. Requests for permission to
+        publish material must be discussed with the archivist or librarian.</p>
+    </userestrict>
+    <prefercite>
+      <head>Preferred Citation</head>
+      <p>[Identification of item], in the Sullivan, N.Y. Congregational Church in Sullivan records,
+        1804-1818, RG5621. The Congregational Library &amp; Archives, Boston, MA.</p>
+    </prefercite>
+    <acqinfo>
+      <head>Acquisition Information</head>
+      <p>Materials were donated to the Congregational Library &amp; Archives by the New York
+        Conference of the United Church of Christ in 1979; no accession number.</p>
+    </acqinfo>
+    <custodhist>
+      <head>Custodial History</head>
+      <p>Materials in this collection were given to the New York Conference of the United Church of
+        Christ at an unknown time, likely following the church's dissolution. This collection was
+        originally processed as part of the New York Conference records (RG0112) circa 1980.</p>
+    </custodhist>
+    <processinfo>
+      <head>Processing Information</head>
+      <p>This collection was processed by Zachary Bodnar, December 2026, according to the rules of
+        Describing Archives: A Content Standard.</p>
+    </processinfo>
+    <bioghist>
+      <head>Historical Note</head>
+      <p>The Congregational Church in Sullivan, New York, was formally gathered in 1804 or 1805,
+        with the first meeting held on March 11, 1804. A Plan of Union Church, the church's original
+        and later adopted governance structure explicitly tied the church to Congregational Polity.
+        A Presbyterian church was also formed in 1807 in Sullivan; that church closed in 1818 with
+        members either moving to a Presbyterian church in Lenox or joining the Congregational Church
+        in Sullivan after the closure. The closure date of the Congregational Church in Sullivan is
+        unknown. Hall's Index of American Presbyterian Congregations notes that a Presbyterian
+        Church in Sullivan dissolved or left the roll in 1831; it is unclear if that refers to this
+        church, the church that closed in 1818, or perhaps a third church.</p>
+    </bioghist>
+    <scopecontent>
+      <head>Scope and Contents</head>
+      <p>This collection contains a single volume of church records which documents the founding of
+        the church, early membership in the church, and contains copies of the church's early
+        constitution and articles of faith.</p>
+    </scopecontent>
+    <controlaccess>
+      <subject identifier="sh85025649" source="lcsh">
+        <part>Church membership.</part>
+      </subject>
+      <subject identifier="sh85025741" source="lcsh">
+        <part>Church records and registers.</part>
+      </subject>
+      <subject identifier="sh85033612" source="lcsh">
+        <part>Covenants (Church polity).</part>
+      </subject>
+      <corpname rules="rda" source="local">
+        <part>Congregational Church in Sullivan (Sullivan, N.Y.)</part>
+      </corpname>
+      <corpname rules="rda" source="local">
+        <part>Sullivan (N.Y.) -- Church history</part>
+      </corpname>
+    </controlaccess>
+    <dsc>
+      <c level="file">
+        <did>
+          <unittitle>Church records</unittitle>
+          <unitdatestructured calendar="gregorian" datechar="creation" unitdatetype="inclusive">
+            <daterange>
+              <fromdate standarddate="1804">1804</fromdate>
+              <todate standarddate="1818">1818</todate>
+            </daterange>
+          </unitdatestructured>
+          <unitdate calendar="gregorian" datechar="creation" unitdatetype="inclusive"
+            >1804-1818</unitdate>
+          <container label="Mixed Materials" localtype="box">NY 2</container>
+          <container localtype="folder">15</container>
+        </did>
+      </c>
+    </dsc>
+  </archdesc>
+</ead>
