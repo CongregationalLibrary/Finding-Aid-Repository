@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="https://raw.githubusercontent.com/SAA-SDT/EAD3/master/ead3.rng"
+      type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<ead xmlns="http://ead3.archivists.org/schema/">
+  <control countryencoding="iso3166-1" dateencoding="iso8601" langencoding="iso639-2b"
+    relatedencoding="marc" repositoryencoding="iso15511" scriptencoding="iso15924">
+    <recordid
+      instanceurl="https://raw.githubusercontent.com/CongregationalLibrary/Finding-Aid-Repository/master/EAD/NoyesGeorgeF-5491.xml"
+      >NoyesGeorgeF-5491</recordid>
+    <representation localtype="pdf"
+      href="https://congregationallibrary.org/wp-content/uploads/2026/12/NoyesGeorgeF-5491.pdf"/>
+    <filedesc>
+      <titlestmt>
+        <titleproper>Letters from the Holy Land, 1856.</titleproper>
+        <author>Téa Belog</author>
+      </titlestmt>
+      <publicationstmt>
+        <publisher>Congregational Library &amp; Archives</publisher>
+        <address>
+          <addressline>14 Beacon Street</addressline>
+          <addressline>Suite 200</addressline>
+          <addressline>Boston, MA 02108</addressline>
+          <addressline localtype="business">617-523-0470</addressline>
+          <addressline localtype="email">info@14beacon.org</addressline>
+          <addressline>
+            <ref href="http://www.CongregationalLibrary.org"
+              linktitle="http://www.CongregationalLibrary.org" show="new"
+              >http://www.CongregationalLibrary.org</ref>
+          </addressline>
+        </address>
+        <date>2026-12-21</date>
+        <num>MS5491</num>
+      </publicationstmt>
+    </filedesc>
+    <maintenancestatus value="derived"/>
+    <maintenanceagency countrycode="US">
+      <agencycode>US-MBC</agencycode>
+      <agencyname>Congregational Library &amp; Archives</agencyname>
+    </maintenanceagency>
+    <languagedeclaration>
+      <language langcode="eng">English</language>
+      <script scriptcode="Latn">Latin</script>
+    </languagedeclaration>
+    <conventiondeclaration>
+      <abbr>DACS 2019.0.3</abbr>
+      <citation>Describing Archives: A Content Standard</citation>
+    </conventiondeclaration>
+    <localcontrol localtype="findaidstatus">
+      <term>completed</term>
+    </localcontrol>
+    <maintenancehistory>
+      <maintenanceevent>
+        <eventtype value="derived"/>
+        <eventdatetime>2026-12-22T15:51:33+00:00</eventdatetime>
+        <agenttype value="machine"/>
+        <agent>ArchivesSpace v3.2.0</agent>
+        <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December 22,
+          2026 at 15:51</eventdescription>
+      </maintenanceevent>
+    </maintenancehistory>
+  </control>
+  <archdesc level="collection">
+    <did>
+      <unittitle>Letters from the Holy Land, 1856.</unittitle>
+      <unitid>MS5491</unitid>
+      <repository>
+        <corpname>
+          <part>Congregational Library &amp; Archives</part>
+        </corpname>
+      </repository>
+      <langmaterial>
+        <languageset>
+          <language langcode="eng">English</language>
+          <script scriptcode="Latn">Latin</script>
+        </languageset>
+      </langmaterial>
+      <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+        <quantity>1</quantity>
+        <unittype>Folder</unittype>
+      </physdescstructured>
+      <unitdatestructured calendar="gregorian" datechar="creation" unitdatetype="inclusive">
+        <datesingle standarddate="1856">1856</datesingle>
+      </unitdatestructured>
+      <abstract>George F. Noyes traveled to the eastern Mediterranean in 1854. He wrote letters
+        about this experience two years later for the Pilgrim Sunday School in San Fransico,
+        California. The letters are bound into one volume and describe his travels to various holy
+        sites following the life of Jesus.</abstract>
+      <origination label="Creator">
+        <persname rules="rda" source="local">
+          <part>Noyes, George F.</part>
+        </persname>
+      </origination>
+    </did>
+    <accessrestrict>
+      <head>Restrictions on Access</head>
+      <p>Access to this collection is unrestricted and open to the public.</p>
+    </accessrestrict>
+    <userestrict>
+      <head>Restrictions on Use</head>
+      <p>Items in this collection are subject to U.S. Copyright Law. It is the responsibility of the
+        researcher to determine the copyright status of collection items and to secure any
+        permissions necessary for their reproduction and publication. Requests for permission to
+        publish material must be discussed with the archivist or librarian.</p>
+    </userestrict>
+    <prefercite>
+      <head>Preferred Citation</head>
+      <p>[Identification of item], in the Letters from the Holy Land, 1856, MS5491. The
+        Congregational Library &amp; Archives, Boston, MA.</p>
+    </prefercite>
+    <acqinfo>
+      <head>Acquisition Information</head>
+      <p>Internal transfer from the Library in February 2024. No prior acquisition information is
+        known. Accession number 2024-05.</p>
+    </acqinfo>
+    <processinfo>
+      <head>Processing Information</head>
+      <p>This collection was processed by Téa Belog, December 2026, according to the rules of
+        Describing Archives: A Content Standard.</p>
+    </processinfo>
+    <bioghist>
+      <head>Biographical Note</head>
+      <p>George F. Noyes traveled to the eastern Mediterranean in 1854. He wrote letters about this
+        experience two years later for the Pilgrim Sunday School in San Fransico, California. He
+        lived in Cambridge, Massachusetts in 1856.</p>
+    </bioghist>
+    <scopecontent>
+      <head>Scope and Contents</head>
+      <p>One volume of twelve bound letters. They are written from George F. Noyes to the Piligrim
+        Sunday School in San Fransico by the request of the superintendent, Samuel N. Lloyd. The
+        letters describe Noyes' travels through and experiences in the eastern Mediterranean,
+        following the life of Jesus and visiting holy sites. There are five additional notes to
+        Lloyd that were sent with the letters about the travel series. Pasted into the beginning of
+        the volume is a clipping of the poem "Palestine" by J.G. Whittier.</p>
+    </scopecontent>
+    <controlaccess>
+      <subject identifier="sh85013642" source="lcsh">
+        <part>Bible -- Geography</part>
+      </subject>
+      <subject identifier="sh85025136" source="lcsh">
+        <part>Christian pilgrims and pilgrimages</part>
+      </subject>
+      <geogname identifier="sh86002688" source="lcsh">
+        <part>Mediterranean Region -- Description and travel</part>
+      </geogname>
+      <geogname identifier="sh2008115875" source="lcsh">
+        <part>Middle East -- Description and travel</part>
+      </geogname>
+      <persname rules="rda" source="local">
+        <part>Lloyd, Samuel N.</part>
+      </persname>
+    </controlaccess>
+    <dsc>
+      <c level="item">
+        <did>
+          <unittitle>Letters from the Holy Land</unittitle>
+          <unitdatestructured calendar="gregorian" datechar="creation" unitdatetype="inclusive">
+            <datesingle standarddate="1856">1856</datesingle>
+          </unitdatestructured>
+          <container label="Mixed Materials" localtype="box">Small 11</container>
+          <container localtype="folder">6</container>
+        </did>
+      </c>
+    </dsc>
+  </archdesc>
+</ead>
